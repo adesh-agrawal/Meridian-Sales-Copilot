@@ -1,0 +1,18 @@
+Acme Retail Pvt Ltd — Employee Census (extract as on 01-Apr-2026),,,,,
+Generated from HRMS. Do not edit header rows.,,,,,
+Emp Code,Member Name,Date of Birth,Gender,Relationship,Sum Insured
+ACM001,Rohan Mehta,14/02/1988,M,Employee,300000
+ACM001,Priya Mehta,22/09/1990,F,Spouse,300000
+ACM001,Aarav Mehta,05/03/2019,M,Child,300000
+ACM002,Sneha Iyer,1985-11-30,Female,Employee,500000
+ACM002,Lakshmi Iyer,1948-06-18,F,Parent,500000
+ACM003,Vikram Singh,03/07/1979,M,Employee,300000
+ACM003,,12/01/2015,M,Child,300000
+ACM004,Fatima Khan,28/08/1992,F,Employee,500000
+ACM005,George Thomas,1975-04-09,,Employee,300000
+ACM006,Anjali Rao,1983-12-25,F,Employee,300000
+ACM006,Suresh Rao,1943-02-14,M,Parent,300000
+ACM007,Deepak Nair,19/06/1990,M,Employee,500000
+ACM008,Meera Joshi,07/07/1986,F,Employee,300000
+ACM009,Arjun Das,1994-10-02,M,Employee,300000
+ACM010,Kavya Reddy,30/05/1991,F,Employee,500000

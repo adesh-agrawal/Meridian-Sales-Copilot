@@ -1,0 +1,11 @@
+Acme Retail Pvt Ltd — Claims register FY25 (Meridian General),,,,,,,
+Policy_Start_Date,Policy_End_Date,Member_Name,Emp_Code,Claimed_Amount,Incurred_Amount,Approved_Amount,Claim_Status
+01/04/2025,31/03/2026,Rohan Mehta,ACM001,185000,142000,142000,Settled
+01/04/2025,31/03/2026,Priya Mehta,ACM001,96000,88500,88500,Settled
+01/04/2025,31/03/2026,Lakshmi Iyer,ACM002,540000,410000,410000,Settled
+01/04/2025,31/03/2026,Vikram Singh,ACM003,72000,0,0,Repudiated
+01/04/2025,31/03/2026,Suresh Rao,ACM006,220000,205000,205000,Settled
+01/04/2025,31/03/2026,Suresh Rao,ACM006,60000,58000,0,Outstanding
+01/04/2025,31/03/2026,Deepak Nair,ACM007,15400,15400,15400,Settled
+01/04/2025,31/03/2026,Meera Joshi,ACM008,9800,9800,9800,Settled
+01/04/2025,31/03/2026,Anjali Rao,ACM006,131000,120000,120000,Settled
